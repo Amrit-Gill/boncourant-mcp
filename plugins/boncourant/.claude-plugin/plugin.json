@@ -1,0 +1,18 @@
+{
+  "name": "boncourant",
+  "displayName": "Boncourant",
+  "version": "1.0.0",
+  "description": "Audit French electricity bills and contracts, check subscribed power and renewal deadlines, and calculate the best supported tariff from dated CRE, Enedis and Médiateur data.",
+  "author": {
+    "name": "AnalyticoTech",
+    "url": "https://boncourant.fr/a-propos"
+  },
+  "homepage": "https://boncourant.fr/agents",
+  "license": "MIT",
+  "keywords": ["electricity", "energy", "france", "invoice-audit", "tariff", "turpe", "trv"],
+  "icon": "./icon.png",
+  "documentationUrl": "https://boncourant.fr/agents",
+  "supportUrl": "https://boncourant.fr/aide",
+  "privacyPolicyUrl": "https://boncourant.fr/rgpd",
+  "termsOfServiceUrl": "https://boncourant.fr/cgu"
+}
